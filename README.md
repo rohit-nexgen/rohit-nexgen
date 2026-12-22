@@ -8,6 +8,28 @@ I'm an Applied AI Engineer at [NexGen AI Solutions](https://nexgenai.solutions) 
 - Built full-stack websites with RAG-powered LLMs that automatically sort inventories of **5,000+ items**, using LangChain and the OpenAI APIs with embeddings, retrieval, and prompt engineering.
 - Train, evaluate, and deploy machine learning models in Python, PyTorch, and JAX, and review how models reason to catch errors such as leaky evaluations and incorrect loss formulations.
 
+## Projects
+
+### Applied AI and machine learning
+
+- [**rag-inventory-showcase**](https://github.com/rohit-nexgen/rag-inventory-showcase): A RAG-powered question answering and document intelligence demo that sorts a 5,000+ item inventory, built with LangChain, hybrid retrieval, and a FastAPI backend. Includes evaluation with leakage controls, Docker, and GitHub Actions CI.
+- [**production-ml-pipeline**](https://github.com/rohit-nexgen/production-ml-pipeline): A machine learning pipeline demo covering training, evaluation, and FastAPI serving of PyTorch and JAX classification models, with Docker and GitHub Actions CI.
+- [**ad-spend-reduction-demo**](https://github.com/rohit-nexgen/ad-spend-reduction-demo): A proof-of-concept demo for an AI ad-spend reduction project, with a FastAPI service over synthetic campaign data, Docker, and GitHub Actions CI.
+
+### Game development
+
+- [**gta-x-pokemon-showcase**](https://github.com/rohit-nexgen/gta-x-pokemon-showcase): GTA X Pokemon, an in-development open-world action game in Unreal Engine 5.9 and C++, combining open-world vehicles with creature capture, real-time combat, and flying mounts. Showcase only; source and assets are private.
+
+### Trading systems
+
+- [**trading-desk-showcase**](https://github.com/rohit-nexgen/trading-desk-showcase): Grok Bot Trading Desk (`grokdesk`), a multi-agent trading desk app in Python and FastAPI with a fail-closed risk gate, a one-writer SQLite ledger, explicit human approval for every trade, a real-time dashboard, and Docker deployment on Fly.io. Showcase only; source and trading logic are private.
+
+### Web and mobile
+
+- [**onlyfirefans-events-app**](https://github.com/rohit-nexgen/onlyfirefans-events-app): Mobile app for fire arts events, built with NativeScript, TypeScript, and Firebase.
+- [**dev-environment-landing-page**](https://github.com/rohit-nexgen/dev-environment-landing-page): Landing page for a cloud development environment, built with React, TypeScript, Vite, and Tailwind CSS, and containerized with Docker for deployment on Fly.io.
+- [**art-print-storefront**](https://github.com/rohit-nexgen/art-print-storefront): Responsive art print storefront built with React, TypeScript, Vite, and Tailwind CSS.
+
 ## Skills
 
 - **Languages and ML:** Python, PyTorch, JAX, model training, evaluation, and deployment
@@ -33,27 +55,3 @@ I'm an Applied AI Engineer at [NexGen AI Solutions](https://nexgenai.solutions) 
 - [NexGen AI Solutions](https://nexgenai.solutions)
 - [AI Engineer Bootcamp introduction](https://www.youtube.com/watch?v=k97YpCMEPvQ&t=55s)
 - [LinkedIn](https://www.linkedin.com/in/rohit-a-651897322)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
