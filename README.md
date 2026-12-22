@@ -18,11 +18,11 @@ I'm an Applied AI Engineer at [NexGen AI Solutions](https://nexgenai.solutions) 
 
 ### Game development
 
-- [**gta-x-pokemon-showcase**](https://github.com/rohit-nexgen/gta-x-pokemon-showcase): GTA X Pokemon, an in-development open-world action game in Unreal Engine 5.9 and C++, combining open-world vehicles with creature capture, real-time combat, and flying mounts. Showcase only; source and assets are private.
+- [**gta-x-pokemon-showcase**](https://github.com/rohit-nexgen/gta-x-pokemon-showcase): GTA X Pokemon, an in-development open-world action game in Unreal Engine 5.9 and C++, combining open-world vehicles with creature capture, real-time combat, and flying mounts. Built through a six-layer production workflow with headless play-in-editor checks and visual gates; Layers 1 to 4 are locked and Layer 5 is in progress as of December 22, 2026. Showcase only; source and assets are private.
 
 ### Trading systems
 
-- [**trading-desk-showcase**](https://github.com/rohit-nexgen/trading-desk-showcase): Grok Bot Trading Desk (`grokdesk`), a multi-agent trading desk app in Python and FastAPI with a fail-closed risk gate, a one-writer SQLite ledger, explicit human approval for every trade, a real-time dashboard, and Docker deployment on Fly.io. Showcase only; source and trading logic are private.
+- [**trading-desk-showcase**](https://github.com/rohit-nexgen/trading-desk-showcase): Grok Bot Trading Desk (`grokdesk`), a multi-agent trading desk app in Python and FastAPI with a fail-closed risk gate, a one-writer SQLite ledger, explicit human approval for every trade, a real-time dashboard, a read-only prediction-market and news research layer, and Docker deployment on Fly.io. A UI revamp is in progress as of December 22, 2026. Showcase only; source and trading logic are private.
 
 ### Web and mobile
 
